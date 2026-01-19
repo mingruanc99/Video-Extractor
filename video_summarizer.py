@@ -9,15 +9,7 @@ import os
 
 
 def summarize_video(video_path, output_path, person_threshold=3, min_scene_duration=2.0):
-    """
-    Summarizes a video by extracting group dance scenes.
 
-    Args:
-        video_path (str): Path to the input video file.
-        output_path (str): Path to save the summarized video file.
-        person_threshold (int): Minimum number of people to detect for a scene to be considered a group scene.
-        min_scene_duration (float): Minimum duration in seconds for a scene to be included in the summary.
-    """
     # Load the YOLOv8 model
     model = YOLO("models/yolov8n.pt")
 
