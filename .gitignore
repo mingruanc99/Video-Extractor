@@ -1,0 +1,16 @@
+# --- Python Ignore ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+include/
+Lib/
+Scripts/
+
+
+# --- OS Junk ---
+.DS_Store
+Thumbs.db
+
+*.md
